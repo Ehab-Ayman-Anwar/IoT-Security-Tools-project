@@ -278,9 +278,3 @@ Ehab Ayman Anwar Fawzy
 
 
 
-#### **License**
-
-
-
-This project is intended for educational and research purposes only.
-
